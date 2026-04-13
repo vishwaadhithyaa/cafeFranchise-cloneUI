@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CafeFranchise - Find Your Local Cafe</title>
+
+    <link rel="shortcut icon" href="./assets/images/logonew.png" type="image/x-icon">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="disclaimer">
+        ⚠️ This website is a student portfolio project and a UI clone created for learning purposes only.
+        It is not affiliated with franchise.
+    </div>
+    <div class="top-bar py-2 px-4 bg-light ">
+        <div class="container-fulid">
+            <div class="row">
+                <div class="col d-flex align-items-center justify-content-end fw-bold letter-spacing-1">
+                    <a href="#" style="color: #451400; font-size: 12px; ">ENABLE ACCESSBILITY</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg sticky-top bg-brand shadow-sm py-2 bg-white">
+        <div class="container-fluid">
+
+            <!-- Mobile Row -->
+            <div class="d-flex align-items-center justify-content-between w-100 d-lg-none py-1 px-3">
+
+                <!-- Logo -->
+                <div>
+                    <img src="./assets/images/logonew.png" alt="" height="50px" class="pe-2">
+                    <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                <!-- Right icons -->
+                <div class="d-flex align-items-center gap-3 letter-spacing-1 ">
+                    <a href="#" class="d-flex align-items-center gap-2 d-none" style="color: #451400;">
+                        <i class="fa-solid fa-location-dot fs-5"></i>
+                        FIND A CAFEFRANCHISE
+                    </a>
+
+                    <a href="#" class="d-flex align-items-center gap-2" style="color: #451400;">
+                        <i class="fa-solid fa-user fs-5"></i>
+                        SIGN IN / JOIN
+                    </a>
+
+                    <i class="fa-solid fa-bag-shopping fs-4" style="color: #451400;"></i>
+
+
+                </div>
+
+            </div>
+
+            <!-- Desktop Layout -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <!-- Logo -->
+                <a class="navbar-brand d-none d-lg-flex align-items-center gap-2 text-uppercase fw-bold mx-3 " href="#">
+                    <img src="./assets/images/logonew.png" alt="" height="62px">
+                </a>
+
+                <!-- Center Menu -->
+                <ul class="navbar-nav me-auto fw-bold letter-spacing-1 " style="font-size:1.4rem; color: #451400;">
+                    <li class="nav-item pe-2"><a class="nav-link" href="#">MENU</a></li>
+                    <li class="nav-item pe-2"><a class="nav-link" href="#">CATERING</a></li>
+                    <li class="nav-item pe-2"><a class="nav-link" href="#">REWARDS</a></li>
+                    <li class="nav-item pe-2"><a class="nav-link" href="#">OUR VALUES</a></li>
+                    <li class="nav-item pe-2"><a class="nav-link" href="#">NUTRITION</a></li>
+                </ul>
+
+                <!-- Right Side Icons -->
+                <div class="d-none d-lg-flex align-items-center justify-content-end gap-4 letter-spacing-1 pe-3">
+
+                    <a href="#" class="d-flex align-items-center gap-2" style="color: #451400;">
+                        <i class="fa-solid fa-location-dot fs-5"></i>
+                        FIND A CAFEFRANCHISE
+                    </a>
+
+                    <a href="#" class="d-flex align-items-center gap-2" style="color: #451400;">
+                        <i class="fa-solid fa-user fs-5"></i>
+                        SIGN IN / JOIN
+                    </a>
+
+                    <i class="fa-solid fa-bag-shopping fs-4" style="color: #451400;"></i>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <div class="offcanvas offcanvas-start " tabindex="-1" id="mobileNav" data-bs-theme="">
+
+        <div class="offcanvas-header border-bottom border-secondary">
+            <h5 class="offcanvas-title font-display fw-bold text-foil text-uppercase letter-spacing-1">Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+
+        </div>
+
+        <div class="offcanvas-body bg-light">
+            <ul class="navbar-nav font-display fw-bold text-uppercase fs-5 d-flex flex-column gap-3 "
+                style="color: #451400;">
+                <li class="nav-item"><a class="nav-link " href="#">MENU</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Catering</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Rewards</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">our values</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Nutrition</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <section class="hero-bg" id="hero">
+
+        <!-- Full-width video -->
+        <video class="hero-video" autoplay muted loop playsinline>
+            <!-- swap src for your real video: assets/images/CAP-Hompage-Hero-Desktop.mp4 -->
+            <source src="./assets/images/CAP-Hompage-Hero-Desktop.mp4" type="video/mp4" />
+        </video>
+
+        <!-- Text overlay -->
+        <div class="hero-content">
+            <div class="hero-inner">
+                <p class="hero-eyebrow d-inline">LIMITED TIME ONLY</p>
+                <h1 class="hero-title">CHICKEN AL PASTOR</h1>
+                <h3 class="hero-lead">WHERE FIRE MEETS FLAVOR</h3>
+                <p style="color: white; font-size: 20px;  text-wrap-mode: wrap;
+   text-wrap-style: balance;">The fans brought it back—try the
+                    perfect balance of heat, pineapple
+                    sweetness, fresh lime, and cilantro.</p>
+                <button class="btn px-4 py-2 fs-5 fw-bold text-white" style="background-color: #ad2118;">ORDER
+                    NOW</button>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="bg-white border-bottom shadow-sm d-flex align-items-center justify-content-center py-2"
+        style="top: 68px; z-index: 1020;">
+        <img src="./assets/images/rew-img.png" alt="" height="65px">
+        <div class="d-flex align-items-center flex-wrap gap-2 mx-3">
+            <p class="fs-5 fw-bold mb-0 letter-spacing-1">JOIN CAFEFRANCHISE REWARDS. UNLOCK FREE CAFEFRANCHISE.</p>
+            <p class="mb-0 d-flex align-items-center gap-2">
+                <a href="#" class="px-4 py-2 bg-brand rounded text-white fw-bold text-decoration-none">CREATE AN
+                    ACCOUNT</a>
+                <span>OR</span>
+                <a href="#" class="text-decoration-underline fw-semibold" style="color: #b68207;">SIGN IN</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="container bg-white" style="max-width: 1200px; margin: auto;">
+        <div class="row text-center row-gap-3">
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/BYOC-crop.png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">BUILD-YOUR-OWN</h3>
+                    <p>Serves 4-6 people</p>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/burrito.png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">BURRITO</h3>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/order.png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">BURRITO BOWL</h3>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/high-protein-meal.png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">HIGH PROTEIN MENU</h3>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/quesadilla.png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">QUESADILLA</h3>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/order(1).png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">SALAD</h3>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/three-tacos.png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">TACOS</h3>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/order(2).png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">KID'S MEAL</h3>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+                <div class="menu-item">
+                    <img src="./assets/images/order(3).png" alt="" height="200px" width="auto">
+                    <h3 class="fw-bold fs-1" style="color: #451400;">CHIPS & SIDES</h3>
+                    <a href="#" class="order-btn">ORDER →</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+
+            <div class="row g-4 py-4">
+
+                <!-- Left Column -->
+                <div class="col-12 col-lg-6 ">
+                    <div class="d-flex align-items-stretch justify-content-between ">
+
+                        <!-- Left Content -->
+                        <div class="d-flex flex-column justify-content-between " style="border: 1px solid #d4cbc7;">
+
+                            <div class="p-3">
+                                <h3 class="fw-bold">
+                                    INTRODUCING BUILD-YOUR-OWN CAFEFRANCHISE
+                                </h3>
+
+                                <p>
+                                    A whole new way to serve Real food for 4-6 people.
+                                    It's a fast, easy, and delicious option that will satisfy any small group.
+                                </p>
+                            </div>
+
+                            <!-- Button at bottom -->
+                            <div class="pb-5 ps-4 pe-2">
+                                <a href="#" class="btn btn-dark px-5 fw-bold text-white "
+                                    style="background-color: #451400;">ORDER NOW</a>
+                            </div>
+
+                        </div>
+
+                        <!-- Image -->
+                        <div>
+                            <img src="assets/images/BYOC-Secondary-Tout-DSK.jpg" style="height:370px; width: auto;">
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Right Column -->
+                <div class="col-12 col-lg-6">
+                    <div class="d-flex align-items-stretch justify-content-between ">
+
+                        <!-- Left Content -->
+                        <div class="d-flex flex-column justify-content-between" style="border: 1px solid #d4cbc7;">
+
+                            <div class="p-3">
+                                <h3 class="fw-bold">
+                                    REAL PROTEIN
+                                    FOR REAL GOALS
+                                </h3>
+
+                                <p>
+                                    Try the New High Protein Menu to hit your protein goals easily. From the New High
+                                    Protein Cup to the Double High Protein Bowl, it’s real protein you want to eat.
+                                </p>
+                            </div>
+                            <!-- Button at bottom -->
+                            <div class="pb-5 ps-4 pe-2">
+                                <a href="#" class="btn btn-dark px-5 fw-bold text-white "
+                                    style="background-color: #451400;">ORDER NOW</a>
+                            </div>
+
+                        </div>
+
+                        <!-- Image -->
+                        <div>
+                            <video autoplay muted loop playsinline style="height: 350px; width: auto;">
+                                <source src="./assets/images/HP-Secondary-Tout-DSK-Opt-2.mp4" type="video/mp4">
+                            </video>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 text-center text-white"
+        style="background:url('./assets/images/pattern-ingredients.svg') center/cover no-repeat;">
+
+        <div class="container">
+
+            <!-- Row 1 -->
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h3 class=" mb-2 fs-1" style="font-weight: 700; color: #451400;">FEATURED</h3>
+                    <a href="#" class="btn btn-dark px-5 py-2 fw-bold text-white "
+                        style="background-color: #451400;">FIND A CAFEFRANCHISE</a>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="row g-4">
+
+                <!-- Column 1 -->
+                <div class="col-12 col-md-4">
+                    <img src="./assets/images/89de0c4f-f9e5-4e47-b4bb-4e104966479b.jpg" class="img-fluid " alt="">
+                    <h4 class="fw-semibold bg-white  py-2" style="color: #451400;">Chicken al Pastor Burrito Bowl</h4>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-12 col-md-4">
+                    <img src="./assets/images/bad4817d-6d38-47f9-90bd-046fbc84af91.jpg" class="img-fluid " alt="">
+                    <h4 class="fw-semibold bg-white  py-2" style="color: #451400;">Chicken al Pastor Burrito</h4>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-12 col-md-4">
+                    <img src="./assets/images/bd340374-1cac-41e2-afe6-ae4f9c160e18.jpg" class="img-fluid " alt="">
+                    <h4 class="fw-semibold bg-white py-2" style="color: #451400;">Chicken al Pastor Fajita Quesadilla
+                    </h4>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <div class="container" style="max-width: 1150px; margin: auto;">
+        <div class="row pt-5 pb-3">
+            <div class="col-12 text-center">
+                <h2 class="fw-bold fs-2">CROWD PLEASERS</h2>
+            </div>
+        </div>
+        <div class="row g-3 pb-5">
+
+            <div class="col-12 col-md-6 col-sm-12 shadow-sm">
+                <div class="crowdCardHeader position-relative p-0">
+                    <img src="./assets/images/Catering.jpg" class="img-fluid w-100" alt="">
+                    <h4 class="position-absolute top-50 start-50 translate-middle text-uppercase text-white letter-spacing-1 fs-3"
+                        style="font-weight:800 ;">
+                        Catering
+                    </h4>
+                </div>
+
+                <div class="crowdCardMain p-3">
+                    <p class="fs-5" style="font-weight: 500;">
+                        From 6 to 200 people Starting at $8.25* / person
+                        Build Your Own Burritos by the Box
+                        Chips & Salsa
+                        Requires 24 hours notice
+                    </p>
+                </div>
+
+                <div class="crowdCardFooter text-center pb-4">
+                    <a href="#" class="py-3 px-5 text-white fw-bold rounded-1 fs-5" style="background:#b68207;">
+                        ORDER CATERING
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-sm-12 shadow-sm">
+                <div class="crowdCardHeader position-relative p-0">
+                    <img src="./assets/images/Group Ordering.jpg" class="img-fluid w-100" alt="">
+                    <h4 class="position-absolute top-50 start-50 translate-middle text-uppercase text-white letter-spacing-1 fs-3"
+                        style="font-weight:800 ;">
+                        group order
+                    </h4>
+                </div>
+
+                <div class="crowdCardMain p-3">
+                    <p class="fs-5" style="font-weight: 500;">
+                        Order up to 15 meals total
+                        Normal menu pricing
+                        Full menu
+                        Personalized meals
+                        Organizer pays
+                        Order and eat today
+                    </p>
+                </div>
+
+                <div class="crowdCardFooter text-center pb-4">
+                    <a href="#" class="py-3 px-5 text-white fw-bold rounded-1 fs-5" style="background:#b68207;">
+                        START A GROUP ORDER
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <section class="contactComponent">
+        <div class="container contactComponentContainer">
+
+            <div class="row gy-4">
+
+                <!-- Column 1 -->
+                <div class="col-12 col-md-6 col-xl-4">
+                    <ul class="contactMenu">
+                        <li>CONTACT SUPPORT</li>
+                        <li>CAREERS</li>
+                        <li>CHIPOTLE GOODS</li>
+                        <li>GIFT CARDS</li>
+                        <li>FUNDRAISING</li>
+                        <li>REWARDS</li>
+                    </ul>
+
+                    <div class="downloadApp mt-5">
+                        <p class="fw-bold text-uppercase">Download Our App</p>
+
+                        <div class="d-flex gap-2">
+                            <img src="./assets/images/footer-app-download.png" height="40">
+                            <img src="./assets/images/footer-google-play.png" height="40">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-12 col-md-6 col-xl-4">
+                    <ul class="contactLinks">
+                        <li>Our Values</li>
+                        <li>News & Events</li>
+                        <li>Investors</li>
+                        <li>Health & Safety</li>
+                        <li>Cultivate Foundation</li>
+                        <li>All Locations</li>
+                        <li>Sustainability</li>
+                        <li>Responsible Disclosure</li>
+                    </ul>
+
+                    <div class="socialLinks mt-5">
+                        <p class="fw-bold text-uppercase">Connect With Us</p>
+
+                        <div class="d-flex gap-3">
+                            <i class="fa-brands fa-instagram"></i>
+                            <i class="fa-brands fa-x-twitter"></i>
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-12 col-md-6 col-xl-4 text-center mx-auto">
+
+                    <img src="./assets/images/rew-img.png" width="80">
+
+                    <p class="text-uppercase small mt-1 fw-bold" style="color: #9c1f16; font-size: 20px;">Join Rewards
+                    </p>
+
+                    <h2 class="fw-bold text-uppercase fs-1">Get Rewarded</h2>
+
+                    <p class="small text-muted">The faster way to free Cafefranchise</p>
+
+                    <button class="btn joinBtn mt-2 fs-4">JOIN NOW</button>
+
+                    <p class="learnMore mt-2 fw-bold fs-6" style="color: #b68207;">LEARN MORE</p>
+
+                </div>
+            </div>
+            <div class="row pt-5">
+                <div class="col-12 d-flex justify-content-start">
+                    <img src="./assets/images/united-states-flag.png" width="30" alt="">
+                    <p class="mb-0 ps-2 fw-semibold fs-6 pt-1">United States</p>
+
+                    <p class="mb-0 ms-3 fw-semibold fs-6 pt-1">© 2026 Cafefranchise</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="bg-light">
+        <div class="container">
+            <div class="row footerBottom py-4 mt-4 bg-light">
+                <div class="col-12">
+                    <div class="footerLinks d-flex flex-wrap gap-4  text-muted  mt-3 mt-lg-0" style="font-weight: 500;">
+
+                        <a href="#">Accessibility Statement</a>
+                        <a href="#">Applicant Privacy Notice</a>
+                        <a href="#">California Transparency in Supply Chains Act</a>
+                        <a href="#">Consumer Health Data Notice</a>
+                        <a href="#">Terms of Use</a>
+                        <a href="#">Cookie Policy</a>
+                        <a href="#">Privacy Center</a>
+                        <a href="#">Privacy Policy, including California Privacy Rights</a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>
+            This website is a UI clone created for educational and portfolio purposes only.
+            All trademarks and brand assets belong to  Cafefranchise.
+        </p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        let cart = [];
+
+        function addToCart(name, price, emoji) {
+            const existing = cart.find(i => i.name === name);
+            if (existing) { existing.qty++; } else { cart.push({ name, price, emoji, qty: 1 }); }
+            renderCart(); showToast(`${emoji} ${name} added!`);
+        }
+
+        function changeQty(name, delta) {
+            const item = cart.find(i => i.name === name);
+            if (!item) return;
+            item.qty += delta;
+            if (item.qty <= 0) cart = cart.filter(i => i.name !== name);
+            renderCart();
+        }
+
+        function renderCart() {
+            const totalItems = cart.reduce((s, i) => s + i.qty, 0);
+            const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+            const tax = subtotal * 0.085;
+            const total = subtotal + tax;
+
+            document.getElementById('cartCount').textContent = totalItems + (totalItems === 1 ? ' item' : ' items');
+            document.getElementById('navCartCount').textContent = totalItems;
+
+            const empty = document.getElementById('cartEmpty');
+            const items = document.getElementById('cartItems');
+            const summary = document.getElementById('cartSummary');
+            const upsell = document.getElementById('upsellStrip');
+
+            if (cart.length === 0) {
+                empty.style.display = 'block'; items.innerHTML = ''; summary.style.display = 'none'; upsell.style.display = 'none';
+            } else {
+                empty.style.display = 'none'; summary.style.display = 'block'; upsell.style.display = 'block';
+                items.innerHTML = cart.map(item => `
+        <div class="d-flex align-items-start gap-3 p-3 border-bottom border-tan hover-bg-cream transition-02">
+          <div class="fs-2 lh-1">${item.emoji}</div>
+          <div class="flex-grow-1">
+            <div class="font-display fw-bold text-uppercase text-dark lh-sm">${item.name}</div>
+            <div class="small text-muted mb-2" style="font-size:12px;">Customized · White Rice</div>
+            <div class="d-flex align-items-center gap-2">
+              <button class="qty-btn" onclick="changeQty('${item.name}', -1)">−</button>
+              <span class="font-display fw-bold fs-6 w-16 text-center" style="min-width: 20px;">${item.qty}</span>
+              <button class="qty-btn" onclick="changeQty('${item.name}', 1)">+</button>
+            </div>
+          </div>
+          <div class="font-display fw-bold fs-5 text-brand">$${(item.price * item.qty).toFixed(2)}</div>
+        </div>
+      `).join('');
+
+                document.getElementById('subtotal').textContent = '$' + subtotal.toFixed(2);
+                document.getElementById('tax').textContent = '$' + tax.toFixed(2);
+                document.getElementById('total').textContent = '$' + total.toFixed(2);
+            }
+        }
+
+        function placeOrder() {
+            if (cart.length === 0) return;
+            showToast('🎉 Order placed! See you in 12 mins!');
+            setTimeout(() => { cart = []; renderCart(); }, 2000);
+        }
+
+        let toastTimer;
+        function showToast(msg) {
+            const t = document.getElementById('toast');
+            document.getElementById('toastMsg').textContent = msg;
+            t.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+        }
+
+        function setOrderTab(el) {
+            document.querySelectorAll('.order-tab').forEach(t => t.classList.remove('active'));
+            el.classList.add('active');
+        }
+
+        function filterCategory(chip, cat) {
+            document.querySelectorAll('.category-chip').forEach(c => c.classList.remove('active'));
+            chip.classList.add('active');
+            document.querySelectorAll('.menu-group').forEach(g => {
+                if (cat === 'all') { g.style.display = 'block'; }
+                else {
+                    const cats = (g.dataset.category || '').split(' ');
+                    g.style.display = cats.includes(cat) ? 'block' : 'none';
+                }
+            });
+        }
+
+        function scrollToCart() {
+            document.getElementById('cart').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,339 @@
+:root {
+    --color-brand: #451400;
+    --color-brand-mid: #6b2400;
+    --color-accent: #ce1126;
+    --color-cream: #f5f0e8;
+    --color-tan: #e8dcc8;
+    --color-text: #2c1800;
+    --color-muted: #7a5c40;
+    --color-green: #2d5a27;
+    --color-foil: #c8a96e;
+    --color-foil-light: #e0c48a;
+
+    --font-display: 'Barlow Condensed', sans-serif;
+    --font-body: 'Barlow', sans-serif;
+}
+
+body {
+    font-family: var(--font-display);
+    background-color: #fff;
+    color: var(--color-text);
+    overflow-x: hidden;
+}
+
+/* Typography Utilities */
+.font-display {
+    font-family: var(--font-display);
+}
+
+.letter-spacing-1 {
+    letter-spacing: 1px;
+}
+
+/* Color Utilities */
+.bg-brand {
+    background-color: var(--color-brand);
+}
+
+.text-brand {
+    color: var(--color-brand);
+}
+
+.text-foil {
+    color: var(--color-foil);
+}
+
+.bg-tan {
+    background-color: var(--color-tan);
+}
+
+.border-tan {
+    border-color: var(--color-tan) !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Custom Logo Mark */
+
+
+/* ── Nav links ── */
+.navbar-nav .nav-link {
+    color: var(--color-brand);
+    padding: 6px 14px;
+    border-radius: 4px;
+    transition: color .2s, background .2s;
+
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--color-foil) !important;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* ── Badge ── */
+#navCartCount {
+    font-size: .65rem;
+    min-width: 18px;
+    height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+}
+
+/* ── Offcanvas ── */
+#mobileNav .offcanvas-body .nav-link {
+    /* color: rgba(255, 255, 255, .75);     */
+    transition: color .2s;
+    padding: 4px 0;
+}
+
+#mobileNav .offcanvas-body .nav-link.text-foil,
+#mobileNav .offcanvas-body .nav-link:hover {
+    color: var(--color-foil) !important;
+}
+
+/* ── Top accessibility bar ── */
+.top-bar {
+    background-color: var(--color-brand-dark);
+    border-bottom: 1px solid rgba(240, 192, 64, .1);
+}
+
+.top-bar p {
+    font-family: var(--font-display);
+    font-size: .75rem;
+    letter-spacing: .08em;
+    color: rgba(255, 255, 255, .6);
+    margin: 0;
+}
+
+.top-bar p a {
+    color: var(--color-foil);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.top-bar p a:hover {
+    color: var(--color-foil-light);
+}
+
+/* Hero Gradient */
+/* ── Hero Section ── */
+
+.hero-bg {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 0 !important;
+}
+
+/* video fills full width, fixed height */
+.hero-video {
+    display: block;
+    width: 100%;
+    height: 65vh;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+/* text sits above the overlay */
+.hero-content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Add this inner wrapper around your content */
+.hero-inner {
+    max-width: 450px;
+    width: 100%;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.hero-eyebrow {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: .85rem;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    color: #fff;
+    margin-bottom: .75rem;
+    padding: 5px 16px;
+    background-color: #ad2118;
+}
+
+.hero-title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: clamp(4rem, 4vw, 5rem);
+    line-height: 1;
+    letter-spacing: 2px;
+    color: #fff;
+    margin-bottom: 1.25rem;
+   text-wrap-mode: wrap;
+   text-wrap-style: balance;
+}
+
+.hero-title em {
+    font-style: normal;
+    color: var(--color-foil);
+}
+
+.hero-lead {
+    color: #fff;
+    font-size: clamp(.9rem, 1.6vw, 1.55rem);
+    max-width: 480px;
+    font-weight: 900;
+    line-height: 1.7;
+}
+
+.btn-brand-outline {
+    background: transparent;
+    border: 2px solid var(--color-foil);
+    color: var(--color-foil);
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: .04em;
+    transition: background .2s, color .2s;
+}
+
+.btn-brand-outline:hover {
+    background: var(--color-foil);
+    color: var(--color-brand);
+}
+
+/* scroll hint */
+.hero-scroll-hint {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: rgba(255, 255, 255, .35);
+    font-size: .68rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    font-family: var(--font-display);
+    animation: bounce 2s infinite;
+}
+
+.menu-item {
+    position: relative;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 12px;
+    transition: background-color 0.3s ease;
+}
+
+/* .menu-item:hover {
+    background-color: #f5f0ee;
+  } */
+
+.menu-item img {
+    transition: transform 0.3s ease;
+}
+
+.menu-item:hover img {
+    transform: scale(1.05);
+}
+
+.order-btn {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    color: #b68207;
+    font-weight: 800;
+    font-size: 1.4rem;
+    text-decoration: none;
+}
+
+.menu-item:hover .order-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.contactComponent {
+    padding-top: 20px;
+}
+
+.contactMenu,
+.contactLinks {
+    list-style: none;
+    padding: 0;
+}
+
+.contactMenu li {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #4b1f0e;
+    letter-spacing: 1px;
+}
+
+.contactLinks li {
+    margin-bottom: 10px;
+    color: #4b1f0e;
+    font-size: 16px;
+    font-weight: 600;
+
+}
+
+.joinBtn {
+    border: 1px solid #4b1f0e;
+    padding: 10px 25px;
+    background: transparent;
+    font-weight: 700;
+    color: #4b1f0e;
+}
+
+.socialLinks i {
+    font-size: 20px;
+    background: #4b1f0e;
+    color: white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.footerBottom {
+    font-size: 14px;
+}
+
+.footerLinks a {
+    text-decoration: none;
+    color: #4b1f0e;
+}
+.disclaimer{
+  background:#ffcc00;
+  color:#000;
+  text-align:center;
+  padding:8px;
+  font-size:14px;
+  font-weight:600;
+}
